@@ -1,0 +1,4 @@
+marketplace,sku,name,region,seller,price_type,price_rub,url,observed_at
+ozon,DEMO-001,Michelin Primacy 5 225/60 R18 100V,Москва,Демо-продавец,regular,21500,https://example.com/demo,2026-12-19T12:00:00+03:00
+ozon,DEMO-001,Michelin Primacy 5 225/60 R18 100V,Москва,Демо-продавец,regular,20900,https://example.com/demo,2026-12-20T12:00:00+03:00
+ozon,DEMO-001,Michelin Primacy 5 225/60 R18 100V,Москва,Демо-продавец,card,20490,https://example.com/demo,2026-12-20T12:00:00+03:00
